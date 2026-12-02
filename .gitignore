@@ -1,0 +1,7 @@
+# Only the encrypted index.html is published. Never commit plaintext sources.
+dashboard.html
+*.plain.html
+src/
+site/
+node_modules/
+.staticrypt.json
